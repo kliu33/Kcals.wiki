@@ -10,17 +10,17 @@
 | created at      | datetime  | not null                  |
 | updated at      | datetime  | not null                  |
 
-> index on username, unique: true
+index on username, unique: true
 
-> index on email, unique: true
+index on email, unique: true
 
-> index on session_token, unique: true
+index on session_token, unique: true
 
-> has_many channels
+has_many channels
 
-> has_many messages
+has_many messages
 
-> belongs_to channels
+belongs_to channels
 
 # channels 
 
@@ -33,9 +33,13 @@
 | updated at  | datetime  | not null                       |
 
 creator_id references user
+
 belongs_to author
+
 has_many users
+
 has_many messages
+
 index on name and creator_id
 
 # messages
@@ -50,5 +54,7 @@ index on name and creator_id
 | updated at  | datetime  | not null                       |
 
 belongs_to user
+
 belongs_to channel
-author_id and channel_id references user and channel
+
+author_id and channel_id references uer and channel
