@@ -1,4 +1,4 @@
-users
+# users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,13 +11,18 @@ users
 | updated at      | datetime  | not null                  |
 
 > index on username, unique: true
+
 > index on email, unique: true
+
 > index on session_token, unique: true
+
 > has_many channels
+
 > has_many messages
+
 > belongs_to channels
 
-channels 
+# channels 
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -33,7 +38,7 @@ has_many users
 has_many messages
 index on name and creator_id
 
-messages
+# messages
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
