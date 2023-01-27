@@ -34,7 +34,7 @@ belongs_to channels
 
 creator_id references user
 
-belongs_to author
+belongs_to creator
 
 has_many users
 
