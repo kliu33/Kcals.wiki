@@ -10,12 +10,12 @@ users
 | created at      | datetime  | not null                  |
 | updated at      | datetime  | not null                  |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
-has_many channels
-has_many messages
-belongs_to channels
+> index on username, unique: true
+> index on email, unique: true
+> index on session_token, unique: true
+> has_many channels
+> has_many messages
+> belongs_to channels
 
 channels 
 
@@ -26,6 +26,7 @@ channels
 | creator_id  | integer   | not null, indexed, foreign key |
 | created at  | datetime  | not null                       |
 | updated at  | datetime  | not null                       |
+
 creator_id references user
 belongs_to author
 has_many users
