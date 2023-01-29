@@ -1,5 +1,7 @@
 # Kcals Design Documents
 
-[MVP List](https://github.com/kliu33/Kcals/wiki/MVP-List)
+[Kcals Live!](https://github.com/kliu33/Kcals/wiki)
 
-[Schema](https://github.com/kliu33/Kcals/wiki/Schema)
+* [MVP List](https://github.com/kliu33/Kcals/wiki/MVP-List)
+
+* [Schema](https://github.com/kliu33/Kcals/wiki/Schema)
