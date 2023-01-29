@@ -10,19 +10,21 @@
 | created at      | datetime  | not null                  |
 | updated at      | datetime  | not null                  |
 
-index on username, unique: true
+* index on `username, unique: true`
 
-index on email, unique: true
+* index on `email, unique: true`
 
-index on session_token, unique: true
+* index on `session_token, unique: true`
 
-has_many channels
+* `has_many channels`
 
-has_many messages
+* `has_many messages`
 
-belongs_to channels
+* `has_many reactions`
 
-# channels 
+* `belongs_to channels`
+
+# `channels`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -32,17 +34,17 @@ belongs_to channels
 | created at  | datetime  | not null                       |
 | updated at  | datetime  | not null                       |
 
-creator_id references user
+* `creator_id` references `user`
 
-belongs_to creator
+* `belongs_to creator`
 
-has_many users
+* `has_many users`
 
-has_many messages
+* `has_many messages`
 
-index on name and creator_id
+* index on `name` and `creator_id`
 
-# messages
+# `messages`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -53,8 +55,24 @@ index on name and creator_id
 | created at  | datetime  | not null                       |
 | updated at  | datetime  | not null                       |
 
-belongs_to user
+* `belongs_to user`
 
-belongs_to channel
+* `belongs_to channel`
 
-author_id and channel_id references uer and channel
+* `has many reactions`
+
+* `author_id` and `channel_id` references `user` and `channel`
+
+# `reactions`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | big int   | not null, primary key          |
+| message_id  | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
+| created at  | datetime  | not null                       |
+| updated at  | datetime  | not null                       |
+
+* `belongs to user`
+
+* `belongs to message`
