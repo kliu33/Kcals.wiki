@@ -1,4 +1,4 @@
-Welcome to the Kcals wiki!
+# Kcals Design Documents
 
 [MVP List](https://github.com/kliu33/Kcals/wiki/MVP-List)
 
