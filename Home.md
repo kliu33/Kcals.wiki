@@ -9,3 +9,5 @@
 * [Sample State](https://github.com/kliu33/Kcals/wiki/Sample-state)
 
 * [Backend Routes](https://github.com/kliu33/Kcals/wiki/Backend-Routes)
+
+* [Frontend routes and components](https://github.com/kliu33/Kcals/wiki/Frontend-Routes-and-components)
