@@ -4,24 +4,24 @@
    users: {
       1: {
         id: 1,
-        username: kaiwen,
-        email: kliu33@buffalo.edu
+        username: "kaiwen",
+        email: "kliu33@buffalo.edu"
       },
       2: {
         id: 2,
-        username: random,
-        email: random@random.com
+        username: "random",
+        email: "random@random.com"
       }
    },
    channels: {
       1: {
         id: 1,
-        name: App Academy,
+        name: "App Academy",
         creator_id: 1
       },
       2: {
         id: 2,
-        name: Random People,
+        name: "Random People",
         creator_id: 2
       }
    },
