@@ -1,3 +1,5 @@
+Welcome to the Kcals wiki!
+
 # Kcals Design Documents
 
 [Kcals Live!](https://github.com/kliu33/Kcals/wiki)
