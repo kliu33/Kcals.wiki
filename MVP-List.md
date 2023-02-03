@@ -14,16 +14,16 @@ Kcals (slack in reverse) is an instant messaging program. It allows users to for
 * Within channels users can edit their own messages
 * Users are able to delete their message within a certain time frame (something slack should have but doesnt)
 
-## 5. Reactions ( February 10th, 1 day )
-* Members can react to messages with emojis
-* Users can start a thread under an existing message 
-
-## 6. Direct Messaging ( February 11th, 1 day)
+## 5. Direct Messaging ( February 10th, 1 day)
 * Members are able to direct message other individuals
 * Users must be logged in to send messages
 
-## 7. Mute and leave groups ( February 12th, 1 day )
-* Users are not forced to stay in a group they don't want to be in, they can mute it or leave it
+## 6. Reactions ( February 11th, 1 day )
+* Members can react to messages with emojis
+* Users can start a thread under an existing message 
 
-## 8. Production README ( February 13th, 1 day )
+## 7. Production README ( February 12th, 1 day )
+
+## Bonus. Mute and leave groups ( February 13th, 1 day )
+* Users are not forced to stay in a group they don't want to be in, they can mute it or leave it
 
