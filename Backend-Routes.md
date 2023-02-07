@@ -1,30 +1,30 @@
 backend routes
 
 ## users
-- `GET` `/api/users` 
-- `POST` `/api/users`
+- `GET` `/api/users` - Returns the user information 
+- `POST` `/api/users` - Signing up
 
 ## session
-- `GET` `/api/session`
-- `POST` `/api/session`
-- `DELETE` `/api/session`
+- `GET` `/api/session` - Restoring session
+- `POST` `/api/session` - Logging in
+- `DELETE` `/api/session` - Logging out
 
 ## groups
-- `GET` `/api/servers`
-- `POST` `/api/servers/:id`
-- `DELETE` `/api/servers`
-- `PATCH` `/api/servers/:id`
+- `GET` `/api/servers` - Returns group list
+- `POST` `/api/servers/:id` - Creating group
+- `DELETE` `/api/servers` - Deleting a group
+- `PATCH` `/api/servers/:id` - Editing a group
 
 ## channels
-- `POST` `/api/channels`
-- `DELETE` `/api/channels/:id`
-- `PATCH` `/api/channels/:id`
+- `POST` `/api/channels` - Creating a channel
+- `DELETE` `/api/channels/:id` - Deleting a channel
+- `PATCH` `/api/channels/:id` - Editing a channel
 
 ## messages
-- `POST` `/api/messages`
-- `DELETE` `/api/messages/:id`
-- `PATCH` `/api/messages/:id`
+- `POST` `/api/messages` - Sending a message 
+- `DELETE` `/api/messages/:id` - Deleting a message
+- `PATCH` `/api/messages/:id` - Editing a message
 
 ## reactions
-- `POST` `/api/reactions`
-- `DELETE` `/api/reactions`
+- `POST` `/api/reactions` - Applying a reaction
+- `DELETE` `/api/reactions` - Removing a reaction
