@@ -2,13 +2,13 @@
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | big int   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password digest | string    | not null                  |
-| session token   | string    | not null, indexed, unique |
-| created at      | datetime  | not null                  |
-| updated at      | datetime  | not null                  |
+| `id`              | big int   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password digest` | string    | not null                  |
+| `session token`   | string    | not null, indexed, unique |
+| `created at`      | datetime  | not null                  |
+| `updated at`      | datetime  | not null                  |
 
 * index on `username, unique: true`
 
@@ -28,11 +28,11 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | big int   | not null, primary key          |
-| name        | string    | not null, indexed, unique      |
-| creator_id  | integer   | not null, indexed, foreign key |
-| created at  | datetime  | not null                       |
-| updated at  | datetime  | not null                       |
+| `id`          | big int   | not null, primary key          |
+| `name`        | string    | not null, indexed, unique      |
+| `creator_id`  | integer   | not null, indexed, foreign key |
+| `created at`  | datetime  | not null                       |
+| `updated at`  | datetime  | not null                       |
 
 * `creator_id` references `user`
 
@@ -48,12 +48,12 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | big int   | not null, primary key          |
-| body        | text      | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| channel_id  | integer   | not null, indexed, foreign key |
-| created at  | datetime  | not null                       |
-| updated at  | datetime  | not null                       |
+| `id`          | big int   | not null, primary key          |
+| `body`        | text      | not null                       |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `channel_id`  | integer   | not null, indexed, foreign key |
+| `created at`  | datetime  | not null                       |
+| `updated at`  | datetime  | not null                       |
 
 * `belongs_to user`
 
@@ -67,11 +67,11 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | big int   | not null, primary key          |
-| message_id  | integer   | not null, indexed, foreign key |
-| author_id   | integer   | not null, indexed, foreign key |
-| created at  | datetime  | not null                       |
-| updated at  | datetime  | not null                       |
+| `id`          | big int   | not null, primary key          |
+| `message_id`  | integer   | not null, indexed, foreign key |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `created at`  | datetime  | not null                       |
+| `updated at`  | datetime  | not null                       |
 
 * `belongs to user`
 
