@@ -12,7 +12,7 @@ backend routes
 ## groups
 - `GET` `/api/servers`
 - `POST` `/api/servers/:id`
-- `DELETE' `/api/servers`
+- `DELETE` `/api/servers`
 - `PATCH` `/api/servers/:id`
 
 ## channels
