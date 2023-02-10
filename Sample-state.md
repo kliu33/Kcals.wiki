@@ -51,7 +51,7 @@
          author_id: 2
       }
    },
-   ui: {
+  ui: {
     loading: true/false,
     modal: true/false
   },
